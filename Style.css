@@ -1,0 +1,100 @@
+@font-face {
+    font-family:malgun ;
+    src: url(./msyhn_boot.ttf);
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+  margin: 0;
+  background: #283345;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "malgun";
+}
+
+span {
+  display: grid;
+  place-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+div.calco {
+  width: 370px;
+  height: 500px;
+  border-radius: 20px;
+  box-shadow: 1px 10px 10px 10px #2e3a4a;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20px;
+  margin:0 20px ;
+}
+
+ div.ecran {
+  width: 90%;
+  height: 80px;   
+  margin: 20px auto 0;
+  padding: 10px;
+  font-size: 3em;
+  color: white;
+  /* overflow: hidden; */
+}
+
+div.ecran span.result-aff {
+  width: 50px;
+  height: 52px;
+  margin-left: 15.5rem;
+}
+div.numbers {
+  width: 90%;
+  height: 82%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 10px 10px;
+
+}
+
+.item {
+  width: 100%;
+  height: 100%;
+  box-shadow: 1px 1px 10px #425063;
+  border-radius: 20px;
+  cursor: pointer;
+  overflow: hidden;
+  font-size: 2.0em;
+  color: #fff;
+}
+
+.item17 {
+  grid-column: 1/3;
+}
+
+.item.active,.item2.active,.item3.active,.item4.active,
+.item5.active,.item6.active,.item7.active,.item8.active,
+.item9.active,.item10.active,.item11.active,.item12.active,
+.item13.active,.item14.active,.item15.active,.item16.active,
+.item17.active,.item18.active,.item19.active {
+  animation: calco alternate 300ms;
+}
+@keyframes  calco {
+  0%{
+    box-shadow: inset 1px 1px 1px  3px #161717;
+    font-size: 1.5em;
+  }
+  100%{
+    box-shadow: 1px 1px 10px #425063;
+    font-size: 2.0em;
+  }
+}
+.bloc1,.bloc2,.bloc3{
+  color: #9ca6b2;
+}
+
+.bloc4,.bloc8,.bloc12,.bloc16,.bloc19{
+    color: #f69d1f;
+}  
